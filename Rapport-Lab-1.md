@@ -1,12 +1,9 @@
 # Rapport Lab 1 - Installation et découverte de Proxmox
 
-## 👥 Contributeurs
-- [Liste des participants]
-
-## 🎯 Contexte
+##  Contexte
 [Description des objectifs et du contexte du laboratoire]
 
-## 📋 Procédure détaillée
+##  Procédure détaillée
 
 ### 1. Connexion sur l'interface graphique de l'hyperviseur Proxmox
 - URL : https://[IP]:8006
@@ -29,3 +26,5 @@ Voir la page dédiée : [[Installation de Proxmox]]
 ### 6. Connexion à l'interface graphique de l'hyperviseur
 - Navigation dans l'interface web
 - Présentation du dashboard
+
+[[Retour à l'accueil|Home]]  
