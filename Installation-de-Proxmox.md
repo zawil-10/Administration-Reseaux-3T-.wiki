@@ -42,10 +42,12 @@ pour la configuration de la localisation, nous avons renseigné les informations
 
 ### 7. Finalisation
 - Vérification du résumé de configuration
+
+![image](https://github.com/user-attachments/assets/9c4e3121-ab8a-4186-bf47-588986ec9a8f)  
+
 - Clic sur "Installer"
 - Redémarrage du système
 
-![image](https://github.com/user-attachments/assets/9c4e3121-ab8a-4186-bf47-588986ec9a8f)
 
 
 [[Retour à l'accueil|Home]]
