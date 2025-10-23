@@ -34,10 +34,10 @@ pour la configuration de la localisation, nous avons renseigné les informations
 - Type de système de fichiers
 
 ### 6. Configuration réseau
-- Adresse IP : [XXX.XXX.XXX.XXX]
-- Masque : [XXX.XXX.XXX.XXX]
-- Passerelle : [XXX.XXX.XXX.XXX]
-- DNS : [XXX.XXX.XXX.XXX]
+- Adresse IP : 172.31.80.4
+- Masque : 255.255.255.0
+- Passerelle : 172.31.80.254
+- DNS : 172.31.80.254
 ![image](https://github.com/user-attachments/assets/96a210f9-e7dd-4dd0-b7b8-50eb909cd889)
 
 ### 7. Finalisation
