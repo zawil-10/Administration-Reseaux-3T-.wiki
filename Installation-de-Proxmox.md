@@ -1,12 +1,15 @@
 # Installation de Proxmox
 
 ## Contexte
-Installation initiale de l'hyperviseur Proxmox pour la virtualisation.
+ce document explique en détail la procédure à suivre pour installer Proxmox via le GUI
 
-## Procédure d'installation
+## Procédure d'installation  
+L'objectif est d'installer un hyperviseur Proxmox via son interface graphique (GUI) afin de pouvoir y créer des machines virtuelles. Nous allons vous détailler les différentes étapes à suivre pour réaliser cela.  
 
-### 1. Choix de l'installation
+### 1. Choix de l'installation  
 - Sélection de l'installation avec GUI
+![Alt Text](<img width="391" height="192" alt="image" src="https://github.com/user-attachments/assets/c606f6e9-59e7-43d5-884b-87cd90997429"/>)
+
 
 ### 2. Acceptation de la licence
 - Lecture et acceptation des termes de licence
