@@ -26,8 +26,8 @@ pour la configuration de la localisation, nous avons renseigné les informations
 
 
 ### 4. Sécurité et alertes
-- **Mot de passe** : [définition du mot de passe ]
-- **Email** : [adresse pour les alertes système]
+- **Mot de passe** : définition du mot de passe 
+- **Email** : adresse pour les alertes système
 
 ### 5. Configuration du stockage
 - Sélection du disque de 8 Go
