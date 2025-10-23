@@ -29,8 +29,3 @@ Voir la page dédiée : [[Installation de Proxmox]]
 ### 6. Connexion à l'interface graphique de l'hyperviseur
 - Navigation dans l'interface web
 - Présentation du dashboard
-
-### 7. Création de nouveaux ponts
-```bash
-# Exemple de commandes utilisées
-nmcli con add type bridge ifname vmbr1
