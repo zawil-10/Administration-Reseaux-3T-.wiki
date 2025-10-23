@@ -7,12 +7,14 @@ ce document explique en détail la procédure à suivre pour installer Proxmox v
 L'objectif est d'installer un hyperviseur Proxmox via son interface graphique (GUI) afin de pouvoir y créer des machines virtuelles. Nous allons vous détailler les différentes étapes à suivre pour réaliser cela.  
 
 ### 1. Choix de l'installation  
-- Sélection de l'installation avec GUI  
+- Sélection de l'installation avec GUI    
+
 ![image](https://github.com/user-attachments/assets/c606f6e9-59e7-43d5-884b-87cd90997429)
 
 
 ### 2. Acceptation de la licence
-- Lecture et acceptation des termes de licence
+- Lecture et acceptation des termes de licence  
+
 ![image](https://github.com/user-attachments/assets/fef2c1b4-f0b9-4982-8e46-95b458d50da0)
 
 
@@ -37,7 +39,8 @@ pour la configuration de la localisation, nous avons renseigné les informations
 - Adresse IP : 172.31.80.4
 - Masque : 255.255.255.0
 - Passerelle : 172.31.80.254
-- DNS : 172.31.80.254
+- DNS : 172.31.80.254  
+
 ![image](https://github.com/user-attachments/assets/96a210f9-e7dd-4dd0-b7b8-50eb909cd889)
 
 ### 7. Finalisation
