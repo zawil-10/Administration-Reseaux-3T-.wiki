@@ -20,12 +20,13 @@ L'objectif est d'installer un hyperviseur Proxmox via son interface graphique (G
 pour la configuration de la localisation, nous avons renseigné les informations ci-dessous
 - Pays: Belgique
 - Fuseau horaire : Europe/Bruxelles 
-- description du clavier : Belgique-Français   
+- description du clavier : Belgique-Français  
+ 
 ![image](https://github.com/user-attachments/assets/2064a154-7a0c-4436-9209-5ceda1cd5bf4)
 
 
 ### 4. Sécurité et alertes
-- **Mot de passe** : [définition du mot de passe root]
+- **Mot de passe** : [définition du mot de passe ]
 - **Email** : [adresse pour les alertes système]
 
 ### 5. Configuration du stockage
@@ -37,10 +38,14 @@ pour la configuration de la localisation, nous avons renseigné les informations
 - Masque : [XXX.XXX.XXX.XXX]
 - Passerelle : [XXX.XXX.XXX.XXX]
 - DNS : [XXX.XXX.XXX.XXX]
+![image](https://github.com/user-attachments/assets/96a210f9-e7dd-4dd0-b7b8-50eb909cd889)
 
 ### 7. Finalisation
 - Vérification du résumé de configuration
 - Clic sur "Installer"
 - Redémarrage du système
+
+![image](https://github.com/user-attachments/assets/9c4e3121-ab8a-4186-bf47-588986ec9a8f)
+
 
 [[Retour à l'accueil|Home]]
