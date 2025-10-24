@@ -91,6 +91,12 @@ Nous saisissons ensuite les paramètres de connexion suivants :
 - **Realm** : `Linux PAM`  
 - **Langue** : `English (English)`   
 
-![image](https://github.com/user-attachments/assets/b3b352f7-e784-4bb7-aa41-f8bce59befd7)
+![image](https://github.com/user-attachments/assets/b3b352f7-e784-4bb7-aa41-f8bce59befd7)   
+
+### 7. Connectivité avec le pare-feu
+
+Une fois connectés à l’hyperviseur, nous vérifions si la connexion avec le **pare-feu** a bien été établie.
+
+![image](https://github.com/user-attachments/assets/126cecd5-df1c-4906-b292-c366890c692c)
 
 [[Retour à l'accueil|Home]]  
