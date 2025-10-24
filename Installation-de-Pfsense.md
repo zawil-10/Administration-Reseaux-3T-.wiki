@@ -3,7 +3,9 @@
 ## Contexte 
 Ce document résume les différentes étapes que nous avons suivies pour l'installation et la configuration de pfSense. 
 
-## 1. Introduction au Déploiement
+## 3. Démarrage de la Machine Virtuelle  
+
+une fois s'etre connecter en RDP comment il est detailler ici 
 
 ![image](https://github.com/user-attachments/assets/1e1b77ff-f513-4a04-a4db-76ad201e7a3e)
 
@@ -11,7 +13,7 @@ Ce document résume les différentes étapes que nous avons suivies pour l'insta
 
 ![image](https://github.com/user-attachments/assets/10f8cf5d-ff4b-4d77-a013-7f97a103ac63)
 
-## 3. Démarrage de la Machine Virtuelle
+
 
 ![image](https://github.com/user-attachments/assets/ba5ad012-2b01-4c1e-87d9-c20a0495f4b0)
 
