@@ -37,14 +37,5 @@ Puis nous avons cliqué sur la nouvelle interface OPT2 pour la configurer et lui
 ![image](https://github.com/user-attachments/assets/6d7434f6-0031-4c19-8ec7-a10dd13f2b8d)
 
 
-## 7. Configuration VLAN et Réseau VM
-
-
-## 8. Règles Firewall et Sécurité
-
-## 9. Validation de la Configuration
-
-## 10. Finalisation
-
 
 [[Retour à l'accueil|Home]]
