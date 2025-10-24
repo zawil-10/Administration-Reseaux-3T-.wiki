@@ -63,7 +63,18 @@ Lors de la connexion, un message d’avertissement s’affiche indiquant qu’il
 Il s’agit d’un avertissement normal lié au certificat de sécurité.  
 Dans ce cas, il suffit de cliquer sur **“Oui”** pour poursuivre et établir la connexion.  
 
-![image](https://github.com/user-attachments/assets/d15aceb3-4944-4d09-8f8e-51ec671efe8c)
+![image](https://github.com/user-attachments/assets/d15aceb3-4944-4d09-8f8e-51ec671efe8c)   
+
+### Connexion à l’hyperviseur
+
+Nous pouvons dès lors nous connecter à notre **hyperviseur**.
+
+**Paramètres de connexion :**
+- **Session** : `Xorg`  
+- **Nom d’utilisateur** : `stu04`  
+- **Mot de passe** : *********************   
+
+![image](https://github.com/user-attachments/assets/56c5ece7-982d-4d3b-bdc2-5bb71460e779)
 
 
 ### 6. Connexion à l'interface graphique de l'hyperviseur
