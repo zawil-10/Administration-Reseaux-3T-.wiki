@@ -1,1 +1,3 @@
-<img width="860" height="717" alt="image" src="https://github.com/user-attachments/assets/3247ea4b-0e28-4adc-ae23-df32ad2ee5dc" />
+## Schéma de notre infrastructure (24-10-2025):
+
+<img width="705" height="606" alt="image" src="https://github.com/user-attachments/assets/029b6925-8d79-46e5-8c18-2da571efe5bf" />
