@@ -77,8 +77,20 @@ Nous pouvons dès lors nous connecter à notre **hyperviseur**.
 ![image](https://github.com/user-attachments/assets/56c5ece7-982d-4d3b-bdc2-5bb71460e779)
 
 
-### 6. Connexion à l'interface graphique de l'hyperviseur
-- Navigation dans l'interface web
-- Présentation du dashboard
+### 6. Accès à l’interface graphique de Proxmox  
+
+Une fois connectés en **RDP**, nous pouvons accéder à l’interface graphique de **Proxmox**.  
+Pour cela, il suffit d’ouvrir un navigateur web et de se rendre à l’adresse suivante :  
+[https://172.31.80.4:8006](https://172.31.80.4:8006),  
+qui correspond à l’adresse IP de la machine virtuelle.
+
+Nous saisissons ensuite les paramètres de connexion suivants :
+
+- **Nom d’utilisateur** : `root`  
+- **Mot de passe** : *************  
+- **Realm** : `Linux PAM`  
+- **Langue** : `English (English)`   
+
+![image](https://github.com/user-attachments/assets/b3b352f7-e784-4bb7-aa41-f8bce59befd7)
 
 [[Retour à l'accueil|Home]]  
