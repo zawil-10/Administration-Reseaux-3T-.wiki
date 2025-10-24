@@ -1,9 +1,9 @@
 # Welcome to the Administration-Reseaux-3T Groupe 4
 ##  Contributeurs
 - Wilfried Zanmo (zawil-10)
-- 
-- 
-- 
+- Sean Vergauwen (sean vergauwen)
+- Edouard Adam  (edouardadm)
+- Lilian Devroye (chicagolil)
 
 ---
 
