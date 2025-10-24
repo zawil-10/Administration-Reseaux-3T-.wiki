@@ -30,12 +30,41 @@ Une fois la machine virtuelle démarrée, nous avons procédé à l’installati
 La procédure d’installation est disponible en suivant ce lien  : [[Installation de Proxmox]]  
 
 ### 4. Connexion à la machine virtuelle
-- Méthode de connexion
-- Outils utilisés
+Une fois l’installation de **Proxmox** terminée, nous pouvons nous connecter à la machine virtuelle.
+
+**Paramètres de connexion :**
+- **Identifiant** : `root`  
+- **Mot de passe** : notre mot de passe personnel  
+
+Après la connexion, il est possible d’accéder à l’interface graphique de **Proxmox** depuis un navigateur web, en utilisant l’adresse IP de la machine virtuelle.  
+
+Pour effectuer cette opération, nous devons d’abord établir une **connexion à distance (RDP)** vers une machine située sur le réseau local (**LAN**) du laboratoire.
+
+>  **Remarque importante :**  
+> La connexion RDP ne fonctionne que si l’on utilise :
+> - une machine de l’**EPHEC**, ou  
+> - une machine personnelle connectée à l’EPHEC via le **Bureau Virtuel**.
 
 ### 5. Connexion RDP
-- Configuration RDP
-- Client utilisé
+### Connexion via le portail EPHEC et accès au Bureau à distance
+
+Une fois identifiés sur le **portail EPHEC** pour accéder au **Bureau Virtuel (VDI)**, nous ouvrons la barre de recherche de Windows et tapons **“Connexion Bureau à distance”**.  
+Lorsque l’application s’affiche, nous la sélectionnons, puis nous renseignons l’adresse de connexion correspondant à notre groupe.
+
+Dans notre cas, nous avons utilisé l’adresse suivante :  
+`193.190.65.82:33891`  
+(car nous faisons partie du **groupe 4**).   
+
+  
+![image](https://github.com/user-attachments/assets/96bcaf41-1a8d-4a55-901b-95eda401b31e)   
+
+
+Lors de la connexion, un message d’avertissement s’affiche indiquant qu’il est **impossible de vérifier l’identité de l’ordinateur distant**.  
+Il s’agit d’un avertissement normal lié au certificat de sécurité.  
+Dans ce cas, il suffit de cliquer sur **“Oui”** pour poursuivre et établir la connexion.  
+
+![image](https://github.com/user-attachments/assets/d15aceb3-4944-4d09-8f8e-51ec671efe8c)
+
 
 ### 6. Connexion à l'interface graphique de l'hyperviseur
 - Navigation dans l'interface web
