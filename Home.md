@@ -14,7 +14,7 @@
 - [[Installation de Proxmox]]
 - [[Installation de Pfsense]]
 - [[Rapport Lab 1]]
-
+- [[schéma]]
 ### Lab 2 - Clustering Proxmox
 - [[Rapport Lab 2]]
 
