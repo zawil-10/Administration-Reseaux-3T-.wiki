@@ -11,6 +11,7 @@ Welcome to the Administration-Reseaux-3T- wiki!
 
 ### Lab 1 - Installation et découverte de Proxmox
 - [[Installation de Proxmox]]
+- [[Installation de Pfsense]]
 - [[Rapport Lab 1]]
 
 ### Lab 2 - Clustering Proxmox
