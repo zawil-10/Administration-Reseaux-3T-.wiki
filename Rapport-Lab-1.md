@@ -16,8 +16,14 @@ Une fois la fenêtre de connexion affichée, nous nous identifions avec les info
 - **Mot de passe** : **************  
 - **Serveur d’authentification** : *Proxmox VE*
 
+![image](https://github.com/user-attachments/assets/b9df7942-d95f-458b-a022-c4639682dbf6)
+
+
 ### 2. Lancement de la machine virtuelle
-[Description de la VM utilisée]
+Une fois connectés à l’interface de Proxmox, nous pouvons repérer la machine virtuelle **"hypps0401"** (correspondant au groupe n°4 pour le Labo 1)  
+En cliquant sur cette machine virtuelle, puis en accédant à l’onglet **Console**, il suffit d’appuyer sur le bouton **“Start Now”** pour démarrer la machine.   
+
+![image](https://github.com/user-attachments/assets/97bb64b8-83cd-43fb-93d8-fe37380518e7)
 
 ### 3. Installation de Proxmox
 Une fois la machine virtuelle démarrée, nous avons procédé à l’installation de Proxmox.  
