@@ -15,7 +15,7 @@ Une fois s'être connecté en RDP comme détaillé ici [[Rapport Lab 1]] et sur 
 
 
 ![image](https://github.com/user-attachments/assets/ba5ad012-2b01-4c1e-87d9-c20a0495f4b0)
-## 4.Configuration prés-Installation  
+
 
  2. Configuration de l'interface VLAN  
 
