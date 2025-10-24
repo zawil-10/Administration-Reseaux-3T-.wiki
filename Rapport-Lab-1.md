@@ -99,4 +99,22 @@ Une fois connectés à l’hyperviseur, nous vérifions si la connexion avec le 
 
 ![image](https://github.com/user-attachments/assets/126cecd5-df1c-4906-b292-c366890c692c)
 
+### 8. configuration du reseau   
+
+Une fois connectés à notre **hyperviseur**, nous allons créer un **Linux Bridge** en conservant les paramètres par défaut.  
+Ce bridge nous servira ultérieurement pour la configuration réseau.
+
+Pour ce faire, nous accédons à l’onglet **“Système”**, puis à la section **“Réseau”** de notre hyperviseur.
+
+#### Étapes de création du Linux Bridge :
+1. Cliquer sur le bouton **“Créer”**  
+2. Sélectionner **“Linux Bridge”**  
+3. Indiquer le nom du bridge : `vmnets`  
+4. Cliquer sur **“Créer”** pour valider la création  
+5. Enfin, cliquer sur **“Apply Configuration”** afin d’appliquer les modifications     
+
+![image](https://github.com/user-attachments/assets/5f7ba5cd-d4f9-44bc-bd20-a0f28209c84d)  
+
+
+
 [[Retour à l'accueil|Home]]  
