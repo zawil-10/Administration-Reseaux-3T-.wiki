@@ -115,6 +115,11 @@ Pour ce faire, nous accédons à l’onglet **“Système”**, puis à la secti
 
 ![image](https://github.com/user-attachments/assets/5f7ba5cd-d4f9-44bc-bd20-a0f28209c84d)  
 
-Après la création de notre **Linux Bridge**, nous pouvons désormais créer le **VLAN 40** sur l’hyperviseur.
+Après la création de notre **Linux Bridge**, nous pouvons désormais créer le **VLAN 40** sur l’hyperviseur.  
+
+Ensuite, nous allons dans la console de l'hyperviseur afin de tester la connectivité en effectuant un ping sur l'adresse IP suivante : 10.4.0.254
+![image](https://github.com/user-attachments/assets/489e7458-6ac2-4810-af07-e38017005f5b)
+
+
 
 [[Retour à l'accueil|Home]]  
