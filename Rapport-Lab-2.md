@@ -107,12 +107,24 @@ Nous nous connectons à l'hyperviseur `hyps0401` qui héberge déjà nos machine
 1. **Accéder au nœud hyps0401**  
    Se connecter à l'interface d'administration du nœud `hyps0401`.
 
-2. **Copier les informations de jointure**  
+2. **Copier les informations de jointure**    
    Naviguer dans la section cluster et copier les informations d'adhésion générées par le système. 
 
 ![image](https://github.com/user-attachments/assets/198893ce-8e8e-40a8-b21f-2ced068f5368)
 
-- Processus de jointure du second nœud  
+- Processus de jointure du second nœud    
+
+1. **Accéder au nœud secondaire**
+   - Se connecter à l'interface de `hyps0402`
+   - Naviguer vers **Datacenter** → **Cluster**
+
+2. **Coller les informations de jointure**
+   - Dans la section d'adhésion au cluster
+   - Coller les informations copiées depuis `hyps0401`
+
+3. **Valider la jointure**
+   - Confirmer l'opération
+   - Attendre la synchronisation automatique
 
 ![image](https://github.com/user-attachments/assets/93d3e121-2154-47e7-a47f-1f4cd31506f1)   
 
