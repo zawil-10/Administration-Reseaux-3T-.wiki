@@ -33,7 +33,10 @@ Afin de valider ultérieurement la fonctionnalité de migration au sein du clust
    Nous créons une nouvelle machine virtuelle basée sur Debian, en suivant la même méthodologie que précédemment.
 
 3. **Référence**  
-   Le processus de création détaillé est identique à celui documenté dans notre [procédure de déploiement VM](https://github.com/zawil-10/Administration-Reseaux-3T-/wiki/Rapport-Lab-1).
+   Le processus de création détaillé est identique à celui documenté dans notre [procédure de déploiement VM](https://github.com/zawil-10/Administration-Reseaux-3T-/wiki/Rapport-Lab-1).  
+
+![image](https://github.com/user-attachments/assets/9c821b04-57e7-4dc2-918b-097d0d666673)
+
 
 ### Préparation Réseau
 #### Tableau des interfaces réseau
@@ -49,7 +52,15 @@ Afin de valider ultérieurement la fonctionnalité de migration au sein du clust
 |-------------|-----------|-----|-----------|----------------|
 | Hyp0402 |vmbr0 | ... | ... | ... |   
 
-#### Configuration des bridges
+#### Configuration des bridges  
+  
+Depuis notre serveur de rebond, nous établissons une connexion sécurisée aux interfaces web de nos deux nœuds Proxmox :  
+- **Nœud 1** : `https://172.31.80.4:8006`  
+- **Nœud 2** : `https://172.31.80.104:8006`  
+
+### **Configuration des ponts réseau**  
+Après authentification, nous procédons à la création de trois nouveaux ponts Linux sur chaque nœud pour segmenter le trafic réseau.  
+
 #### Bridge SAN
 - **Nom** : `san`
 - **IP** : `10.250.0.4/24` (hyp01), `10.250.0.104/24` (hyp02)
