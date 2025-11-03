@@ -83,14 +83,32 @@ Après authentification, nous procédons à la création de trois nouveaux ponts
 
 ##  Création du Cluster
 
-### Étape 1 - Création du cluster
-- Nom du cluster : `cluster-GID`
-- Configuration réseau de migration  
+### Étape 1 - Création du cluster  
+
+Maintenant que la configuration réseau est finalisée sur les deux nœuds, nous pouvons procéder à la création formelle du cluster. Cette opération s'effectue en deux phases : l'initialisation sur le nœud principal, puis l'ajout du nœud secondaire.
+
+### **Procédure de création du cluster**
+
+#### **1. Initialisation du cluster sur hyps0401 (nœud principal)**
+Nous nous connectons à l'hyperviseur `hyps0401` qui héberge déjà nos machines virtuelles de test.
+
+**Étapes à suivre :**
+1. Naviguer vers **Datacenter** → **Cluster**
+2. Cliquer sur **Créer un cluster**
+3. Saisir les paramètres suivants :
+   - **Nom du cluster** : `cluster-04` (en référence à notre GID 04)
+   - **Réseau du cluster** : Sélectionner le pont dédié à la migration  
 
 ![image](https://github.com/user-attachments/assets/d3f11652-fd65-49ee-ada7-987a481217e4)
 
 ### Étape 2 - Jointure au cluster
-- Récupération des informations de jointure  
+- Récupération des informations de jointure     
+
+1. **Accéder au nœud hyps0401**  
+   Se connecter à l'interface d'administration du nœud `hyps0401`.
+
+2. **Copier les informations de jointure**  
+   Naviguer dans la section cluster et copier les informations d'adhésion générées par le système. 
 
 ![image](https://github.com/user-attachments/assets/198893ce-8e8e-40a8-b21f-2ced068f5368)
 
