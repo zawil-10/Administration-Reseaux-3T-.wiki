@@ -14,7 +14,11 @@
 ##  Configuration Préalable
 
 ### Prérequis
-- Installation du second Proxmox
+- Installation du second Proxmox   
+
+![image](https://github.com/user-attachments/assets/9319bf0f-6bf7-466e-b297-9378a6edf132)
+
+
 - Configuration des dépôts
 - Vérification de l'accès aux interfaces
 
@@ -35,18 +39,27 @@
 #### Configuration des bridges
 - Bridge `san` (MTU 9000)
 - Bridge `migration` 
-- Bridge `vmNet` (VLAN activé)
+- Bridge `vmNet` (VLAN activé)  
+
+![image](https://github.com/user-attachments/assets/66161f05-0346-499c-8f72-6d92d32efc13)
 
 ##  Création du Cluster
 
 ### Étape 1 - Création du cluster
 - Nom du cluster : `cluster-GID`
-- Configuration réseau de migration
-- Capture d'écran de la création
+- Configuration réseau de migration  
+
+![image](https://github.com/user-attachments/assets/d3f11652-fd65-49ee-ada7-987a481217e4)
 
 ### Étape 2 - Jointure au cluster
-- Récupération des informations de jointure
-- Processus de jointure du second nœud
+- Récupération des informations de jointure  
+
+![image](https://github.com/user-attachments/assets/198893ce-8e8e-40a8-b21f-2ced068f5368)
+
+- Processus de jointure du second nœud  
+
+![image](https://github.com/user-attachments/assets/93d3e121-2154-47e7-a47f-1f4cd31506f1)   
+
 - Vérification du statut du cluster
 
 ##  Configuration du SAN
