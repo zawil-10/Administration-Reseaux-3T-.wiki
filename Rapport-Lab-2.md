@@ -1,6 +1,5 @@
 ##  Introduction
-- Objectifs du laboratoire
-- Concepts clés (Cluster, SAN, Stockage partagé)
+Dans ce travail pratique, nous allons poursuivre la mise en place de notre infrastructure de base en configurant un cluster Proxmox à haute disponibilité. Cela consistera à interconnecter nos deux serveurs Proxmox afin qu’ils fonctionnent comme un seul système, tout en mettant en place un stockage partagé pour activer des fonctionnalités avancées, telles que la migration à chaud des machines virtuelles.
 
 ##  Architecture du Labo
 ### Topologie réseau
@@ -9,14 +8,9 @@
 ![image](https://github.com/user-attachments/assets/b6a51a4c-7fd7-4c26-abf4-ee7e2515bd5b)
 
 
-- Adressage IP des hyperviseurs
-
-### Matériel et VM utilisés
-- Liste des hyperviseurs Proxmox
-- Machines virtuelles déployées
-
 ##  Configuration Préalable
-
+  Tout d'abord, il faut installer Proxmox sur le deuxième hyperviseur en suivant la procédure réalisée au Lab 1.  
+   Vous pouvez consulter cette procédure en cliquant sur ce lien : [[Installation de Proxmox]]
 ### Prérequis
 - Installation du second Proxmox   
 
@@ -41,9 +35,23 @@
 | Hyp0402 |vmbr0 | ... | ... | ... |   
 
 #### Configuration des bridges
-- Bridge `san` (MTU 9000)
-- Bridge `migration` 
-- Bridge `vmNet` (VLAN activé)  
+#### Bridge SAN
+- **Nom** : `san`
+- **IP** : `10.250.0.4/24` (hyp01), `10.250.0.104/24` (hyp02)
+- **Interface** : ens21
+- **MTU** : 9000 ()
+
+#### Bridge Migration  
+- **Nom** : `migration`
+- **IP** : `10.250.1.4/24` (hyp01), `10.250.1.104/24` (hyp02)
+- **Interface** : ens20
+- **MTU** : 1500
+
+#### Bridge VMNet
+- **Nom** : `vmNet`
+- **Interface** : ens19
+- **VLAN** : Activé
+- **IP** : Aucune
 
 ![image](https://github.com/user-attachments/assets/66161f05-0346-499c-8f72-6d92d32efc13)
 
