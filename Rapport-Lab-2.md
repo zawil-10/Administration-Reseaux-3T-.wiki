@@ -61,7 +61,7 @@
 - Configuration des volumes
 - Options de partage   
  
-<img width="1600" height="703" alt="image" src="https://github.com/user-attachments/assets/f88d0084-9577-4a8e-bf54-d8e57358dc2b" />
+![image](https://github.com/user-attachments/assets/f88d0084-9577-4a8e-bf54-d8e57358dc2b)
 
   
 ##  Validation et Tests
