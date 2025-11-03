@@ -70,7 +70,10 @@
 ### Configuration iSCSI
 - Paramètres du portal iSCSI
 - Sélection du target
-- Configuration des nœuds
+- Configuration des nœuds  
+
+![image](https://github.com/user-attachments/assets/a81ce90f-0610-4b51-8dd7-683bb16a357a)
+
 
 ### Création LVM partagé
 - Sélection du stockage iSCSI
