@@ -1,8 +1,11 @@
 ##  Introduction
 Dans ce travail pratique, nous allons poursuivre la mise en place de notre infrastructure de base en configurant un cluster Proxmox à haute disponibilité. Cela consistera à interconnecter nos deux serveurs Proxmox afin qu’ils fonctionnent comme un seul système, tout en mettant en place un stockage partagé pour activer des fonctionnalités avancées, telles que la migration à chaud des machines virtuelles.
 
-##  Architecture du Labo
-### Topologie réseau
+##  Architecture du Labo  
+### Topologie réseau  
+
+Nous avons établi un aperçu du schéma final de notre infrastructure après la migration, afin d'obtenir une vision générale de l'architecture.  
+
 - Schéma des réseaux (Management, SAN, Migration, VM Network)    
 
 ![image](https://github.com/user-attachments/assets/b6a51a4c-7fd7-4c26-abf4-ee7e2515bd5b)
