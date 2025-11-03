@@ -4,7 +4,11 @@
 
 ##  Architecture du Labo
 ### Topologie réseau
-- Schéma des réseaux (Management, SAN, Migration, VM Network)
+- Schéma des réseaux (Management, SAN, Migration, VM Network)    
+
+![image](https://github.com/user-attachments/assets/b6a51a4c-7fd7-4c26-abf4-ee7e2515bd5b)
+
+
 - Adressage IP des hyperviseurs
 
 ### Matériel et VM utilisés
