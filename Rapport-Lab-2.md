@@ -60,7 +60,10 @@
 
 ![image](https://github.com/user-attachments/assets/93d3e121-2154-47e7-a47f-1f4cd31506f1)   
 
-- Vérification du statut du cluster
+- Vérification du statut du cluster  
+
+![image](https://github.com/user-attachments/assets/87855e8f-e718-4278-84b5-83a65be8bb31)
+
 
 ##  Configuration du SAN
 
