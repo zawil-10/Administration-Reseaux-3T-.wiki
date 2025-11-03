@@ -22,8 +22,15 @@
 #### Tableau des interfaces réseau
 | Hyperviseur | Interface | MAC | Nom Linux | Bridge associé |
 |-------------|-----------|-----|-----------|----------------|
-| Hyp01 | ... | ... | ... | ... |
-| Hyp02 | ... | ... | ... | ... |
+| Hyp0401 | vmbr0 | ... | ... | ... |
+|         | vmnets | ... | ... | ... |
+|         | vmnets.40 | ... | ... | ... |
+
+
+
+| Hyperviseur | Interface | MAC | Nom Linux | Bridge associé |
+|-------------|-----------|-----|-----------|----------------|
+| Hyp0402 |vmbr0 | ... | ... | ... |   
 
 #### Configuration des bridges
 - Bridge `san` (MTU 9000)
@@ -52,8 +59,11 @@
 ### Création LVM partagé
 - Sélection du stockage iSCSI
 - Configuration des volumes
-- Options de partage
+- Options de partage   
+ 
+<img width="1600" height="703" alt="image" src="https://github.com/user-attachments/assets/f88d0084-9577-4a8e-bf54-d8e57358dc2b" />
 
+  
 ##  Validation et Tests
 
 ### Tests de connectivité
