@@ -20,8 +20,20 @@ Nous avons établi un aperçu du schéma final de notre infrastructure après la
 ![image](https://github.com/user-attachments/assets/9319bf0f-6bf7-466e-b297-9378a6edf132)
 
 
-- Configuration des dépôts
-- Vérification de l'accès aux interfaces
+##  Déploiement de la deuxième machine virtuelle
+
+### **Contexte**
+Afin de valider ultérieurement la fonctionnalité de migration au sein du cluster, il est nécessaire de déployer une seconde machine virtuelle.
+
+### **Procédure**
+1. **Connexion à l'hyperviseur**  
+   Nous nous connectons à notre premier hyperviseur `hyps2201` via l'interface web Proxmox.
+
+2. **Création de la VM**  
+   Nous créons une nouvelle machine virtuelle basée sur Debian, en suivant la même méthodologie que précédemment.
+
+3. **Référence**  
+   Le processus de création détaillé est identique à celui documenté dans notre [procédure de déploiement VM](#lien-vers-la-procédure).
 
 ### Préparation Réseau
 #### Tableau des interfaces réseau
