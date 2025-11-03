@@ -33,7 +33,7 @@ Afin de valider ultérieurement la fonctionnalité de migration au sein du clust
    Nous créons une nouvelle machine virtuelle basée sur Debian, en suivant la même méthodologie que précédemment.
 
 3. **Référence**  
-   Le processus de création détaillé est identique à celui documenté dans notre [procédure de déploiement VM](#lien-vers-la-procédure).
+   Le processus de création détaillé est identique à celui documenté dans notre [procédure de déploiement VM](https://github.com/zawil-10/Administration-Reseaux-3T-/wiki/Rapport-Lab-1).
 
 ### Préparation Réseau
 #### Tableau des interfaces réseau
