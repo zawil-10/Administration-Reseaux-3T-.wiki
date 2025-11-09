@@ -157,7 +157,9 @@ Nous nous connectons à l'hyperviseur `hyps0401` qui héberge déjà nos machine
 - Ping entre machines virtuelles
 - Vérification avant migration
 
-### Migration de VM
+### Migration de VM   
+![image](https://github.com/user-attachments/assets/fd865184-c95a-4620-aee3-cb74cf62d661)
+
 - Processus de migration
 - Sélection du stockage LVM
 - Tests post-migration
