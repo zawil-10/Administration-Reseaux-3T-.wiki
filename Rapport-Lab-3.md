@@ -171,8 +171,7 @@ Nous allons commencer par les utiliseurs. Pour ce faire, rendez-vous dans sur la
     
 
   Nous allons dans form13.lab, faites clique-gauche dessus, sélectionnez ensuite la création d'un nouvel objet (le carré rouge au-dessus sur la capture d'écran qui suit)  
-
-  ![image](https://github.com/user-attachments/assets/35cbcf0e-25f8-4807-9a4b-23832c80cfab)  
+ 
 
   Vous allez vous diriger sur le nouveau dossier que nous venons de créer **utilisateurs**, ensuite vous pouvez sélectionner la création d'un nouvel utilisateur (rectangle rouge au-dessus de la capture d'écran qui suit)  
 
@@ -184,8 +183,7 @@ Nous allons commencer par les utiliseurs. Pour ce faire, rendez-vous dans sur la
   3. Votre Nom et Prénom
   4. Le début de votre mail
   5. Votre ID de connexion windows  
-
-  ![image](https://github.com/user-attachments/assets/384dff01-7979-4a1d-adb4-dc2d5b494014)  
+ 
 
   Vous allez ensuite devoir choisir un mot de passe pour le compte que vous venez de créer. Petit conseil, utilisez un mot de passe robuste et sélectionnez l'option 'User must change password at next logon' ce qui permettra à l'utilisateurs de modifier sont mot de passe à la première connexion.  
 
