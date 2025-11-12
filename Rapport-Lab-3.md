@@ -29,7 +29,7 @@ Une fenêtre va alors s'ouvrir pour vous demander de confirmer la suppression, p
 ![image](https://github.com/user-attachments/assets/58d6a9c8-dc11-4e85-8794-1549ca2cc493)
 
 Comme pour le ZFS de votre Datacenter, il faudra aussi le supprimer au niveau de vos hyperviseur. Vous pouvez donc refaire la même manipulation qu'au-dessus mais sur **hyp-stu-GID** voici un screenshot pour vous aider.
-<details>
+
   
   ![image](https://github.com/user-attachments/assets/dd3d3b10-e59e-495b-a3bb-64f1aaef0651)  
 
@@ -383,9 +383,6 @@ C'est un ensemble de règles pour renforcer la sécurité des mots de passe pour
 ## Configuration du RDP
 Nous allons utiliser ce protocole qui permet de se connecter et de contrôler un ordinnateur à distance via une interface graphique. Il va surtout servir à l'administation. Pour ce faire, restez toujours dans le menu où nous étions précédemment et suivez ces étapes:  
 
-<details>
-  <summary>➤ Cliquez ici pour afficher les étapes à suivre</summary>
-
   vous pouvez alors vous diriger dans `Computer Configuration > Policies > Administrative Templates:... > Windows Components > Remote Desktop Services > Remote Desktop Session Host > Connections` et cliquer gauche sur Connections. Comme ceci:  
 
   ![image](https://github.com/user-attachments/assets/b7f69e8c-73fc-4c08-b1a3-242447bf9fa9)  
@@ -402,10 +399,7 @@ Nous allons utiliser ce protocole qui permet de se connecter et de contrôler un
 </details>
 
 ## Application d'un GPO à un groupe
-Maintenant que nous avons modifié les paramètres de notre GPO, nous allons le lier au groupe "groupe13" afin que les politique configurées s'appliquent à tous les membres de ce groupe. Pour ce faire rendez-vous dans sur la machine Server et suivez ces étapes:  
-
-<details>
-  <summary>➤ Cliquez ici pour afficher les étapes à suivre</summary>
+Maintenant que nous avons modifié les paramètres de notre GPO, nous allons le lier au groupe "groupe13" afin que les politique configurées s'appliquent à tous les membres de ce groupe. Pour ce faire rendez-vous dans sur la machine Server et suivez ces étapes:    
 
   ![image](https://github.com/user-attachments/assets/e20b6dc0-5057-4f82-a3fa-ada166688050)  
 
