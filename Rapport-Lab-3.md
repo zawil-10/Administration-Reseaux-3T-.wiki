@@ -238,5 +238,63 @@ Cocher les rôles suivants :
 ### Redémarrage
 12. Une fois l'installation terminée, la machine **redémarre automatiquement** pour finaliser l'installation d'Active Directory.  
 
-![image](https://github.com/user-attachments/assets/f191b734-6fe1-4bf8-85e4-8e715a7a6f00)
+![image](https://github.com/user-attachments/assets/f191b734-6fe1-4bf8-85e4-8e715a7a6f00)   
 
+## 5. Gestion des Organizational Units
+
+### Objectif
+Créer une structure organisationnelle propre dans Active Directory en créant les Organizational Units (OU) suivantes :
+
+- **utilisateurs**
+- **groupes** 
+- **ordinateurs**
+
+### 5.1. Création d'un Organizational Unit
+
+#### Accès à la console d'administration
+1. Dans le **Server Manager**, aller dans le menu **"Tools"**
+2. Sélectionner **"Active Directory Users and Computers"**
+
+![image](https://github.com/user-attachments/assets/191cccb5-c8f6-4103-b3fb-12fdff69edf5)
+
+
+#### Création de l'OU
+3. Dans la console ADUC :
+   - Faire un **clic droit** sur le domaine **"stu24.lab"**
+   - Sélectionner **"New"** → **"Organizational Unit"**  
+
+![image](https://github.com/user-attachments/assets/68088626-d3ac-4bea-a8c4-6d6b34f693d3)
+
+
+4. Configuration de l'OU :
+   - Saisir le **nom** de l'OU (ex: "utilisateurs")
+   - Cliquer sur **"OK"** pour valider la création
+
+#### Répéter l'opération pour chaque OU nécessaire
+
+### 5.2. Création d'un utilisateur
+
+#### Lancement de la création
+1. Dans la console ADUC :
+   - Faire un **clic droit** sur l'OU **"utilisateurs"**
+   - Sélectionner **"New"** → **"User"**
+
+![image](https://github.com/user-attachments/assets/7d91676c-f2c1-4bce-87fa-e3625424254e)
+
+
+#### Saisie des informations
+2. Renseigner les champs obligatoires :
+   - **First name** (Prénom)
+   - **Last name** (Nom)
+   - **User logon name** (Nom de connexion)
+
+#### Configuration du mot de passe
+3. Définir les paramètres de sécurité :
+   - Saisir le **mot de passe**
+   - Confirmer le mot de passe
+   - Cocher **"User must change password at next logon"**
+
+#### Finalisation
+4. Cliquer sur **"Finish"** pour créer l'utilisateur
+
+![image](https://github.com/user-attachments/assets/47986ec7-243b-483a-ba1f-084e1470a96d)
