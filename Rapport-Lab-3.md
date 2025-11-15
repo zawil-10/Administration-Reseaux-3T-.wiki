@@ -57,10 +57,10 @@ Une fenêtre va s'ouvrir où vous pouvez renseigner l'url d'installation de votr
 Faites cela pour les deux liens ci-dessus.
 
 ## Etape 3
-Nous devons maintenant créer notre VM (machine virtuel) qui va nous servir de Windows server. Dirigez-vous vers cette procédure pour réaliser cela : [Création d'un Windows Server](https://github.com/zawil-10/Administration-Reseaux-3T-/wiki/Installation-de-Windows-Server)
+Nous devons maintenant créer notre VM (machine virtuel) qui va nous servir de Windows server. Dirigez-vous vers cette procédure pour réaliser cela : [Création d'un Windows Server](******************************)
 
 ## Etape 4
-Maintenant que notre VM est installe, Lancez-la et suivez cette procédure pour réaliser la configuration de votre "Windows Server" : [Procédure d'installation de notre Windows Server](****************************************************)
+Maintenant que notre VM est installe, Lancez-la et suivez cette procédure pour réaliser la configuration de votre "Windows Server" : [Procédure d'installation de notre Windows Server](https://github.com/zawil-10/Administration-Reseaux-3T-/wiki/Installation-de-Windows-Server)
 
 ## 2.2. Connexion au compte administrateur
 
