@@ -297,4 +297,53 @@ Créer une structure organisationnelle propre dans Active Directory en créant l
 #### Finalisation
 4. Cliquer sur **"Finish"** pour créer l'utilisateur
 
-![image](https://github.com/user-attachments/assets/47986ec7-243b-483a-ba1f-084e1470a96d)
+![image](https://github.com/user-attachments/assets/47986ec7-243b-483a-ba1f-084e1470a96d)  
+
+## 5.3. Création d'un groupe
+
+### Lancement de la création
+1. Dans la console **Active Directory Users and Computers** :
+   - Faire un **clic droit** sur l'Organizational Unit **"groupes"**
+   - Sélectionner **"New"** → **"Group"**  
+
+![image](https://github.com/user-attachments/assets/f38a5da2-6afc-49c7-bad6-fb22947d7333)
+
+
+### Configuration du groupe
+2. Renseigner les propriétés du groupe :
+   - **Group name** : Saisir le nom du groupe
+   - **Group scope** : Conserver **"Global"** (valeur par défaut)
+   - **Group type** : Conserver **"Security"** (valeur par défaut)
+
+![image](https://github.com/user-attachments/assets/7706ca49-7ef2-4b28-96e8-646781f78e69)
+
+
+### Validation
+3. Cliquer sur **"OK"** pour finaliser la création du groupe  
+
+## 5.4. Ajout d'un utilisateur dans un groupe
+
+### Assignation de l'utilisateur à un groupe
+1. Dans la console **Active Directory Users and Computers** :
+   - Naviguer vers l'OU **"utilisateurs"**
+   - Faire un **clic droit** sur l'utilisateur concerné
+   - Sélectionner l'option **"Add to a group..."**
+
+### Sélection du groupe
+2. Dans la fenêtre de sélection :
+   - Saisir le **nom du groupe** dans le champ de recherche
+   - Cliquer sur **"Check Names"** pour valider et résoudre le nom  
+
+![image](https://github.com/user-attachments/assets/097a8c85-5a6d-4968-9de3-9202533b58f5)
+
+3. Confirmation :
+   - Le système complète automatiquement le nom du groupe
+   - Cliquer sur **"OK"** pour finaliser l'ajout
+
+### Vérification de l'appartenance
+4. Contrôle de l'assignation :
+   - Double-cliquer sur l'utilisateur pour ouvrir ses **propriétés**
+   - Aller dans l'onglet **"Member Of"**
+   - Vérifier que le groupe apparaît dans la liste des appartenances  
+
+![image](https://github.com/user-attachments/assets/1427cbd7-44d6-483d-a489-54b9a82be8c1)
