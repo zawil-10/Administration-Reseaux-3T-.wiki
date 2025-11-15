@@ -154,5 +154,41 @@ La machine virtuelle a reçu un nom automatique lors de son déploiement. Pour u
    - Cliquer sur **"Apply"** pour enregistrer les changements
    - **Redémarrer** la machine pour finaliser l'application du nouveau nom   
 
-![image](https://github.com/user-attachments/assets/e1f3a939-2ec9-4cfd-b7ff-0a7e12b9c336)
+![image](https://github.com/user-attachments/assets/e1f3a939-2ec9-4cfd-b7ff-0a7e12b9c336)   
 
+## 4. Configuration du Domain Controller
+
+**Important** : Les opérations suivantes sont exclusivement effectuées sur la machine virtuelle serveur.
+
+### 4.1. Ajout des rôles et fonctionnalités
+
+#### Accès à l'assistant d'installation
+1. Dans le **Server Manager**, aller dans le menu **"Manage"**
+2. Sélectionner l'option **"Add Roles and Features"**   
+
+![image](https://github.com/user-attachments/assets/8029a8b0-dab4-4c4e-b35e-df4a26d70a7b)
+
+
+#### Configuration de l'installation
+3. Choisir le type d'installation : **"Role-based or feature-based installation"**
+4. Sélectionner le serveur de destination pour l'installation
+
+#### Sélection des rôles
+Cocher les rôles suivants :
+
+-  **Active Directory Domain Services**
+-  **DNS Server** 
+-  **DHCP Server**
+-  **File and Storage Services**   
+
+![image](https://github.com/user-attachments/assets/d6c916ae-b82a-4682-acf7-f735b2f61177)
+
+
+#### Validation des fonctionnalités
+5. Pour chaque rôle sélectionné :
+   - Cliquer sur **"Add Features"** dans la fenêtre pop-up qui apparaît
+6. Dans la section des fonctionnalités :
+   - Ajouter uniquement **"Group Policy Management"**
+7. Cliquer sur **"Next"** pour poursuivre l'installation  
+
+![image](https://github.com/user-attachments/assets/57c6be3d-dffe-4c7b-9e2c-cd1baf10ddc9)
