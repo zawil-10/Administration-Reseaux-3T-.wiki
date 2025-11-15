@@ -21,6 +21,7 @@
 ### Lab 3 - Active Directory
 - [[Rapport Lab 3]]  
 - [[Installation de Windows Server]]  
+- [[Création d'une machine virtuelle Windows]]
 ### Lab 4 - Active Directory - FSMO
 - [[Rapport Lab 4]]
 
