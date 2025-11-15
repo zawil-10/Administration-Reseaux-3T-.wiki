@@ -135,5 +135,24 @@ Nous choisissons l'option "Use the following IP address" et nous pouvons mainten
 
 ![image](https://github.com/user-attachments/assets/3e7c2a08-95a3-4156-ad30-f6566c049452)
 
-    
+## 3.3. Changement du nom de la machine virtuelle
+
+### Contexte
+La machine virtuelle a reçu un nom automatique lors de son déploiement. Pour une meilleure identification dans l'infrastructure, nous personnalisons ce nom.
+
+### Procédure de renommage
+
+1. **Accéder aux propriétés système** :
+   - Dans le **Server Manager**, localiser le paramètre **"Computer name"**
+   - Cliquer sur le **texte bleu** à droite de ce paramètre
+
+2. **Modifier le nom** :
+   - Dans la fenêtre **"System Properties"**, cliquer sur le bouton **"Change..."**
+   - Saisir le **nouveau nom** souhaité dans le champ "Computer name"
+
+3. **Validation des modifications** :
+   - Cliquer sur **"Apply"** pour enregistrer les changements
+   - **Redémarrer** la machine pour finaliser l'application du nouveau nom   
+
+![image](https://github.com/user-attachments/assets/e1f3a939-2ec9-4cfd-b7ff-0a7e12b9c336)
 
