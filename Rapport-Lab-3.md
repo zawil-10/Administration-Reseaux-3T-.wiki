@@ -72,5 +72,68 @@ Une fois la machine virtuelle démarrée, l'écran de connexion Windows Server a
 - Saisir le mot de passe défini lors de l'installation
 - Cliquer sur "Se connecter"   
 
-[!image](https://github.com/user-attachments/assets/ff6f5507-81e9-45bb-80e9-ec40a107526a)
+![image](https://github.com/user-attachments/assets/ff6f5507-81e9-45bb-80e9-ec40a107526a)
+
+## 3. Configuration de base des machines virtuelles
+
+### 3.1. Configuration commune
+Les opérations suivantes doivent être réalisées sur **les deux machines** (serveur et client) :
+
+### 3.2. Premier démarrage
+Au lancement de la machine virtuelle, l'application **Server Manager** s'ouvre automatiquement. Cette interface centrale permet de gérer :
+
+-  Renommage de la machine
+-  Attribution d'adresse IP
+-  Changement du fuseau horaire (Time zone)
+-  Gestion de l'Active Directory
+-  Configuration des rôles et fonctionnalités
+
+### 3.3. Problème détecté : Cartes réseau manquantes
+**Observation importante** : Aucune option n'est disponible pour attribuer une adresse IP à la machine.
+
+**Cause identifiée** : 
+- Aucune carte réseau n'est installée
+- Les drivers réseau VirtIO sont manquants
+- La carte réseau VirtIO n'est pas reconnue par Windows
+
+![image](https://github.com/user-attachments/assets/af2bc702-6916-484b-ab59-93825ca369ff)
+  
+
+![image](https://github.com/user-attachments/assets/e54724a6-0767-47dd-a1cc-541328055d4c)
+
+
+### 3.4. Résolution requise
+Il est nécessaire d'installer les **drivers VirtIO** avant de pouvoir configurer le réseau.   
+
+![image](https://github.com/user-attachments/assets/e00d0cf9-cb07-41e4-9838-be4ea16deec6)  
+
+## 3.2. Attribution d'une adresse IP
+
+### Procédure de configuration réseau
+
+Pour attribuer une adresse IP statique à la machine :
+
+1. **Accéder aux paramètres réseau** :
+   - Dans le **Server Manager**, localiser le paramètre **"Ethernet"**
+   - Cliquer sur le **texte bleu** situé à droite de ce paramètre  
+
+![image](https://github.com/user-attachments/assets/9667d51d-2d65-48b6-9425-f0a32d4010a8)
+
+
+2. **Ouvrir la gestion des connexions** :
+   - Cette action ouvre l'onglet **"Network Connections"**
+   - Cet interface regroupe l'ensemble des interfaces réseau disponibles
+
+3. **Sélection de l'interface** :
+   - Identifier l'interface **"Ethernet"** dans la liste
+   - Effectuer un **clic droit** sur cette interface
+   - Sélectionner **"Properties"** dans le menu contextuel   
+
+![image](https://github.com/user-attachments/assets/ae5dfaad-828d-4ed9-b6c7-a063e6ec3196)  
+
+Nous choisissons l'option "Use the following IP address" et nous pouvons maintenant attribuer une adresse IP statique à notre machine. Nous remplissons également le masque de sous-réseau, la passerelle par défaut, ainsi que le serveur DNS.  
+
+![image](https://github.com/user-attachments/assets/3e7c2a08-95a3-4156-ad30-f6566c049452)
+
+    
 
