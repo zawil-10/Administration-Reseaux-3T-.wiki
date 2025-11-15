@@ -191,4 +191,52 @@ Cocher les rôles suivants :
    - Ajouter uniquement **"Group Policy Management"**
 7. Cliquer sur **"Next"** pour poursuivre l'installation  
 
-![image](https://github.com/user-attachments/assets/57c6be3d-dffe-4c7b-9e2c-cd1baf10ddc9)
+![image](https://github.com/user-attachments/assets/57c6be3d-dffe-4c7b-9e2c-cd1baf10ddc9)   
+
+## 4.2. Configuration du Domain Controller
+
+### Lancement de la promotion
+1. Après l'installation des rôles, une **notification** apparaît dans le Server Manager
+2. Cliquer sur : **"Promote this server to a domain controller"**  
+
+<img width="1600" height="410" alt="image" src="https://github.com/user-attachments/assets/a19d5eb8-29c5-4e74-8700-6404731d34db)
+
+
+### Configuration du domaine
+3. Sélectionner le type de déploiement :
+   - Choisir **"Add a new forest"** (aucun domaine parent existant)
+4. Définir le nom de domaine racine :
+   - Saisir : **"stu04.lab"**  
+
+![image](https://github.com/user-attachments/assets/ca64d44a-2e12-4a49-8b3e-91c580ce5f82)
+
+### Configuration des services
+5. Options DNS :
+   -  Cocher l'option **"DNS server"**
+6. Mot de passe DSRM :
+   - Définir le **motde passe Directory Services Restore Mode**
+7. Délégation DNS :
+   - Ignorer la délégation DNS → Cliquer sur **"Next"**
+
+### Paramètres avancés
+8. Nom NetBIOS :
+   - Conserver le nom par défaut : **"STU04"**  
+
+![image](https://github.com/user-attachments/assets/1f3d4b0d-6ac9-4841-ba67-095e74b94b74)
+
+9. Chemins des fichiers système :
+   - Conserver les **emplacements par défaut** proposés
+
+### Validation et installation
+10. Vérification des paramètres :
+    - Examiner le résumé de configuration
+    - Cliquer sur **"Next"** si tous les paramètres sont corrects
+
+11. Installation finale :
+    - Cliquer sur **"Install"** pour lancer la configuration du Domain Controller
+
+### Redémarrage
+12. Une fois l'installation terminée, la machine **redémarre automatiquement** pour finaliser l'installation d'Active Directory.  
+
+![image](https://github.com/user-attachments/assets/f191b734-6fe1-4bf8-85e4-8e715a7a6f00)
+
