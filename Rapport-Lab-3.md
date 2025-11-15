@@ -199,7 +199,7 @@ Cocher les rôles suivants :
 1. Après l'installation des rôles, une **notification** apparaît dans le Server Manager
 2. Cliquer sur : **"Promote this server to a domain controller"**  
 
-<img width="1600" height="410" alt="image" src="https://github.com/user-attachments/assets/a19d5eb8-29c5-4e74-8700-6404731d34db)
+![image](https://github.com/user-attachments/assets/a19d5eb8-29c5-4e74-8700-6404731d34db)
 
 
 ### Configuration du domaine
