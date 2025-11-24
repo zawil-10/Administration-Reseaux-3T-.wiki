@@ -235,7 +235,11 @@ Cocher les rôles suivants :
 11. Installation finale :
     - Cliquer sur **"Install"** pour lancer la configuration du Domain Controller
 
-### Redémarrage
+### Redémarrage   
+
+Nous effectuons la commande "dcdiag" afin de vérifier que les connexions et le DNS sont correctement configurés     
+![image](https://github.com/user-attachments/assets/8e54b596-de77-4fc1-804b-0a16af6d55e3) 
+
 12. Une fois l'installation terminée, la machine **redémarre automatiquement** pour finaliser l'installation d'Active Directory.  
 
 ![image](https://github.com/user-attachments/assets/f191b734-6fe1-4bf8-85e4-8e715a7a6f00)   
