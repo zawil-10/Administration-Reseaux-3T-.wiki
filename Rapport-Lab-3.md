@@ -350,4 +350,24 @@ Créer une structure organisationnelle propre dans Active Directory en créant l
    - Aller dans l'onglet **"Member Of"**
    - Vérifier que le groupe apparaît dans la liste des appartenances  
 
-![image](https://github.com/user-attachments/assets/1427cbd7-44d6-483d-a489-54b9a82be8c1)
+![image](https://github.com/user-attachments/assets/1427cbd7-44d6-483d-a489-54b9a82be8c1)   
+
+## 6. Intégration d'un ordinateur au domaine
+
+Nous allons maintenant procéder à l'ajout de notre seconde machine virtuelle, qui aura le rôle de station cliente au sein du domaine **stu24.lab**.
+
+### 6.1. Configuration du serveur DNS sur le poste client
+
+Avant l'intégration au domaine, il est nécessaire de modifier la configuration réseau du poste client pour qu'il utilise le contrôleur de domaine **WIN-SERVER** comme serveur DNS principal.
+
+**Procédure :**
+1. Accédez aux **Propriétés** de la connexion réseau
+2. Modifiez les paramètres DNS
+3. Saisissez l'adresse IP de **stu04-DC-01** dans le champ "Serveur DNS préféré"
+4. Validez les modifications
+
+Cette étape est essentielle pour permettre au client de résoudre les noms du domaine et de communiquer correctement avec le contrôleur de domaine.  
+
+
+![image](https://github.com/user-attachments/assets/4342ed4d-0136-4c8a-bcb2-08228d18c1fa)
+
