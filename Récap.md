@@ -1241,3 +1241,11 @@ If the PDC is down, the following things can happen :
 - **Lockout Inconsistency**: An account might be correctly locked out on one DC but remain accessible on another due to the lack of a central authority for failed attempts.
 
 
+- Pour le GPO:
+
+<img width="1170" height="2532" alt="gpo1" src="https://github.com/user-attachments/assets/db305a1e-cc96-490d-96cc-1732f772acad" />
+
+
+<img width="1170" height="2532" alt="gpo2" src="https://github.com/user-attachments/assets/19e52c37-48cc-4bff-8039-97a99c75c768" />
+
+
